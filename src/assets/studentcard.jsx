@@ -1,5 +1,6 @@
 import "./../App.css";
 import { useState } from "react";
+import { Link } from "react-router-dom";
 
 function StudentCard(props) {
   const [coordonneesVisibles, setCoordonneesVisibles] = useState(false);
@@ -35,6 +36,7 @@ function StudentCard(props) {
         <button onClick={basculerCoordonnees}>
         {coordonneesVisibles ? "Masquer les coordonnées" : "Afficher les coordonnées"}
         </button>
+        <Link className="card-link" to={`/etudiants/${props.id}`}>Détails</Link>
         <button onClick={() => props.onSupprimer(props.id)}>Supprimer</button>
         <button onClick={() => props.onModifier(props.id)}>modifier</button>
       </div>

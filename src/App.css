@@ -47,6 +47,67 @@ body {
   text-decoration: underline;
 }
 
+.navbar a.active {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+main {
+  flex: 1;
+}
+
+.page-content {
+  padding: 32px 20px;
+  color: #333;
+}
+
+.page-content > h1 {
+  margin: 0 0 20px;
+  font-size: 32px;
+  color: #2d3a87;
+  letter-spacing: 0;
+}
+
+.home-page {
+  padding: 90px 20px;
+}
+
+.page-link,
+.card-link {
+  display: inline-block;
+  color: #2d3a87;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.page-link {
+  margin-top: 20px;
+  padding: 10px 16px;
+  color: white;
+  background: #5b5bd6;
+  border-radius: 8px;
+}
+
+.card-link {
+  padding: 10px 16px;
+  background: #eef0ff;
+  border-radius: 8px;
+}
+
+.page-link:hover,
+.card-link:hover {
+  text-decoration: underline;
+}
+
+.detail-card {
+  margin: 0 auto;
+}
+
+.empty-state {
+  width: 100%;
+  color: #666;
+}
+
 /* ===== Recherche ===== */
 input[type="text"] {
   display: block;
